@@ -7,6 +7,7 @@ Use https://github.com/zerebubuth/openstreetmap-cgimap/blob/master/lighttpd.conf
 ```
 
 server.modules = ( "mod_access", "mod_rewrite", "mod_fastcgi",  "mod_proxy" )
+
 $HTTP["request-method"] == "GET" {
   url.rewrite-once = (
     "^/api/0\.6/map(\.json)?(\?(.*))?$" => "/dispatch.map",
