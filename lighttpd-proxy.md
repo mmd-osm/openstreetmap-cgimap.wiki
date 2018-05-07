@@ -11,7 +11,7 @@ server.modules = ( "mod_access", "mod_rewrite", "mod_fastcgi",  "mod_proxy" )
 $HTTP["request-method"] == "POST" {
   url.rewrite-once = (
 
-    "^/api/0\.6/changeset/[[:digit:]]+/upload$" => "/dispatch.map",
+    "^/api/0\.6/changeset/[[:digit:]]+/upload.*$" => "/dispatch.map",
   )
 }
 
